@@ -1,0 +1,115 @@
+:host {
+  --result-bg: #5a7260;
+  --result-window-bg: #f5f0e8;
+}
+
+ion-content {
+  --background: url('/assets/SplashPage.png') center center / cover no-repeat;
+}
+
+.result-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+.result-header {
+  padding: 28px 16px 16px;
+  text-align: center;
+  width: 100%;
+
+  .result-title {
+    font-family: "Playfair Display", serif;
+    font-style: italic;
+    font-size: 28px;
+    font-weight: 600;
+    color: white;
+    margin: 0;
+  }
+
+  .result-subtitle {
+    font-family: "Playfair Display", serif;
+    font-size: 32px;
+    font-weight: 800;
+    color: white;
+    letter-spacing: 2px;
+    margin: 0;
+  }
+}
+
+// Arco
+.result-window {
+  background: var(--result-window-bg);
+  border-radius: 140px 140px 16px 16px;
+  width: 90%;
+  height: 45vh;
+  padding: 40px 24px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-image: url('/assets/SplashPage.png');
+  background-size: cover;
+  background-position: center;
+  background-blend-mode: soft-light;
+  background-color: var(--result-window-bg);
+
+  .recycle-icon {
+    color: #4a7c59;
+    margin-bottom: 12px;
+
+    ion-icon {
+      font-size: 52px;
+    }
+  }
+
+  .score-display {
+    margin-bottom: 12px;
+  }
+
+  .score-text {
+    font-size: 68px;
+    font-weight: 800;
+    color: #2d3b2d;
+    line-height: 1;
+  }
+
+  .feedback-message {
+    color: #3d3d3d;
+    font-size: 16px;
+    text-align: center;
+    padding: 0 8px;
+    line-height: 1.5;
+    margin: 0;
+  }
+}
+
+// Botones FUERA del arco
+.result-buttons {
+  width: 90%;
+  padding: 20px 0;
+  display: flex;
+  gap: 12px;
+
+  ion-button {
+    --border-radius: 14px;
+    font-weight: bold;
+    font-size: 15px;
+    flex: 1;
+    height: 54px;
+    text-transform: none;
+  }
+
+  .retry-button {
+    --background: #3d5443;
+    --color: white;
+  }
+
+  .home-button {
+    --background: #6b7d5e;
+    --color: white;
+  }
+}

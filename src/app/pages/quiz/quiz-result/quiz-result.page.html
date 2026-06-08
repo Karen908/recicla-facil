@@ -1,0 +1,29 @@
+<ion-content>
+  <div class="result-container">
+    <div class="result-header">
+      <h1 class="result-title">Quiz</h1>
+      <h2 class="result-subtitle">RESULTADOS</h2>
+    </div>
+
+    <div class="result-window">
+      <div class="recycle-icon">
+        <ion-icon name="leaf-outline"></ion-icon>
+      </div>
+
+      <div class="score-display">
+        <span class="score-text">{{ scoreDisplay() }}</span>
+      </div>
+
+      <p class="feedback-message">{{ feedbackMessage() }}</p>
+    </div>
+
+    <div class="result-buttons">
+      <ion-button class="retry-button" (click)="retryQuiz()">
+        Intentar de nuevo
+      </ion-button>
+      <ion-button class="home-button" (click)="goHome()">
+        Volver al inicio
+      </ion-button>
+    </div>
+  </div>
+</ion-content>
