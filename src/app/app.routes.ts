@@ -26,4 +26,18 @@ export const routes: Routes = [
         (m) => m.CategoriesPage
       ),
   },
+
+  {
+    path: 'quiz',
+    loadComponent: () =>
+      import('./pages/quiz/quiz.page').then((m) => m.QuizPage),
+  },
+
+  {
+    path: 'quiz/result',
+    loadComponent: () =>
+      import('./pages/quiz/quiz-result/quiz-result.page').then(
+        (m) => m.QuizResultPage
+      ),
+  },
 ];

@@ -1,0 +1,72 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/home"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Recicla Fácil</ion-title>
+  </ion-toolbar>
+  <ion-progress-bar [value]="progress()"></ion-progress-bar>
+</ion-header>
+
+<ion-content>
+  @if (currentQuestion(); as question) {
+    <div class="quiz-container">
+      <div class="question-card">
+        <div class="question-card-header">
+          <h2 class="quiz-card-title">Cuestionario</h2>
+        </div>
+        <div class="question-card-body">
+          <p class="question-text">{{ question.text }}</p>
+        </div>
+      </div>
+
+      <div class="options-list">
+        @for (option of question.options; track option.id) {
+          <div
+            class="option-card {{ getOptionClass(option.id) }}"
+            (click)="selectOption(option.id)"
+          >
+            <span class="radio-indicator" [class.checked]="selectedOption === option.id"></span>
+            <span class="option-text">{{ option.text }}</span>
+          </div>
+        }
+      </div>
+
+      @if (answerResult) {
+        <div class="feedback" [class.correct]="answerResult.isCorrect" [class.incorrect]="!answerResult.isCorrect">
+          <p class="feedback-text">
+            @if (answerResult.isCorrect) {
+              ¡Correcto!
+            } @else {
+              Incorrecto
+            }
+          </p>
+          <p class="explanation-text">{{ answerResult.explanation }}</p>
+        </div>
+      }
+
+      @if (!answerResult) {
+        <ion-button
+          class="action-button"
+          expand="block"
+          [disabled]="!selectedOption"
+          (click)="submitAnswer()"
+        >
+          Responder
+        </ion-button>
+      } @else {
+        <ion-button
+          class="action-button"
+          expand="block"
+          (click)="nextQuestion()"
+        >
+          @if (isLastQuestion()) {
+            Finalizar
+          } @else {
+            Siguiente
+          }
+        </ion-button>
+      }
+    </div>
+  }
+</ion-content>
