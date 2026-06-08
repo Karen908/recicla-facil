@@ -40,4 +40,25 @@ export const routes: Routes = [
         (m) => m.QuizResultPage
       ),
   },
+  {
+    path: 'plastico',
+    loadComponent: () => import('./pages/plastico/plastico.page').then( m => m.PlasticoPage)
+  },
+  {
+    path: 'vidrio',
+    loadComponent: () => import('./pages/vidrio/vidrio.page').then( m => m.VidrioPage)
+  },
+  {
+    path: 'carton',
+    loadComponent: () => import('./pages/carton/carton.page').then( m => m.CartonPage)
+  },
+  {
+    path: 'papel',
+    loadComponent: () => import('./pages/papel/papel.page').then( m => m.PapelPage)
+  },
+  {
+    path: 'metal',
+    loadComponent: () => import('./pages/metal/metal.page').then( m => m.MetalPage)
+  },
+
 ];
