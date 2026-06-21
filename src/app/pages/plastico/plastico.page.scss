@@ -1,8 +1,101 @@
-ion-content {
-  --background: #dfe7df; 
+ion-toolbar {
+  --background: #5f7d56;
+  --color: white;
 }
-h2 {
-  font-weight: bold;          /* Negrita */
-  color: #004d26;             /* Verde oscuro */
-  text-align: center;         /* Centrado */
+
+ion-content.material-detail {
+  --background: #f0f5ef;
+}
+
+.material-hero {
+  text-align: center;
+  padding: 16px 0 8px;
+
+  img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    background: #eef3ed;
+    padding: 12px;
+    margin-bottom: 12px;
+  }
+
+  h2 {
+    font-family: "Playfair Display", serif;
+    font-weight: 700;
+    color: #004d26;
+    font-size: 24px;
+    margin: 0 0 8px;
+  }
+
+  .intro {
+    color: #444;
+    font-size: 15px;
+    line-height: 1.5;
+    max-width: 340px;
+    margin: 0 auto;
+  }
+}
+
+.info-section, .tips-section {
+  background: white;
+  border-radius: 16px;
+  padding: 16px 20px;
+  margin: 16px 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+
+  h3 {
+    font-size: 17px;
+    font-weight: 700;
+    margin: 0 0 10px;
+    color: #2d3b2d;
+  }
+
+  ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    li {
+      padding: 6px 0;
+      font-size: 14px;
+      line-height: 1.5;
+      color: #333;
+      border-bottom: 1px solid #f0f0f0;
+
+      &:last-child {
+        border-bottom: none;
+      }
+    }
+  }
+}
+
+.info-section.yes h3 {
+  color: #2e7d32;
+}
+
+.info-section.no h3 {
+  color: #c62828;
+}
+
+.tips-section h3 {
+  color: #f57f17;
+}
+
+@media (min-width: 768px) {
+  .material-hero img {
+    width: 160px;
+    height: 160px;
+  }
+
+  .material-hero h2 {
+    font-size: 30px;
+  }
+
+  .info-section, .tips-section {
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+  }
 }

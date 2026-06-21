@@ -3,23 +3,48 @@
     <ion-buttons slot="start">
       <ion-back-button defaultHref="/categories"></ion-back-button>
     </ion-buttons>
-    <ion-title>Atrás</ion-title>
+    <ion-title>Metal</ion-title>
   </ion-toolbar>
 </ion-header>
 
-<ion-content class="ion-padding">
-  <h2>Reciclaje de Metal</h2>
+<ion-content class="ion-padding material-detail">
+  <div class="material-hero">
+    <img src="assets/metal.png" alt="Reciclaje de metal" />
+    <h2>Reciclaje de Metal</h2>
+    <p class="intro">
+      El metal reciclado se transforma en nuevos envases, herramientas y piezas industriales sin perder propiedades.
+    </p>
+  </div>
 
-  <img src="assets/metal.png" 
-       alt="Reciclaje de metal" 
-       style="width:60%; max-width:220px; display:block; margin:0 auto 16px; border-radius:8px;" />
+  <div class="info-section yes">
+    <h3> Qué sí reciclar</h3>
+    <ul>
+      <li>Latas de aluminio (refrescos, cervezas)</li>
+      <li>Latas de conservas y alimentos (acero)</li>
+      <li>Papel de aluminio limpio</li>
+      <li>Tapas metálicas de frascos</li>
+      <li>Aerosoles vacíos (sin perforar)</li>
+    </ul>
+  </div>
 
-  <p>
-    El metal reciclado se transforma en nuevos envases, herramientas y piezas industriales.
-    <br><br>
-    • Separa latas de aluminio y acero.<br>
-    • Límpialas antes de depositarlas.<br>
-    • Evita mezclar metales con residuos peligrosos.<br>
-    • Usa el contenedor gris o amarillo según la normativa local.
-  </p>
+  <div class="info-section no">
+    <h3> Qué no reciclar</h3>
+    <ul>
+      <li>Pilas y baterías (llevar a punto de acopio especial)</li>
+      <li>Electrodomésticos (llevar a punto limpio)</li>
+      <li>Utensilios de cocina (sartenes, ollas)</li>
+      <li>Latas con restos de pintura o productos químicos</li>
+      <li>Cables eléctricos</li>
+    </ul>
+  </div>
+
+  <div class="tips-section">
+    <h3> Consejos</h3>
+    <ul>
+      <li>Enjuaga las latas antes de depositarlas.</li>
+      <li>No aplastes las latas (las máquinas las clasifican por forma).</li>
+      <li>Separa aluminio y acero si tu localidad lo requiere.</li>
+      <li>Usa el contenedor amarillo o gris según la normativa local.</li>
+    </ul>
+  </div>
 </ion-content>

@@ -3,23 +3,47 @@
     <ion-buttons slot="start">
       <ion-back-button defaultHref="/categories"></ion-back-button>
     </ion-buttons>
-    <ion-title>Atrás</ion-title>
+    <ion-title>Vidrio</ion-title>
   </ion-toolbar>
 </ion-header>
 
-<ion-content class="ion-padding">
-  <h2>Reciclaje de Vidrio</h2>
+<ion-content class="ion-padding material-detail">
+  <div class="material-hero">
+    <img src="assets/glass.png" alt="Reciclaje de vidrio" />
+    <h2>Reciclaje de Vidrio</h2>
+    <p class="intro">
+      El vidrio es 100% reciclable y puede transformarse en nuevos envases infinitamente sin perder calidad.
+    </p>
+  </div>
 
-  <img src="assets/glass.png" 
-       alt="Reciclaje de vidrio" 
-       style="width:60%; max-width:220px; display:block; margin:0 auto 16px; border-radius:8px;" />
+  <div class="info-section yes">
+    <h3> Qué sí reciclar</h3>
+    <ul>
+      <li>Botellas de bebidas (vino, cerveza, refrescos)</li>
+      <li>Frascos de mermelada, salsas y conservas</li>
+      <li>Envases de perfumes y cosméticos de vidrio</li>
+      <li>Frascos de medicamentos (vacíos y limpios)</li>
+    </ul>
+  </div>
 
-  <p>
-    El vidrio es 100% reciclable y puede transformarse en nuevos envases sin perder calidad.
-    <br><br>
-    • Deposita solo botellas y frascos de vidrio.<br>
-    • Retira tapas y corchos antes de reciclar.<br>
-    • No mezcles vidrio con cerámica, espejos o bombillas.<br>
-    • Usa siempre el contenedor verde para vidrio.
-  </p>
+  <div class="info-section no">
+    <h3> Qué no reciclar</h3>
+    <ul>
+      <li>Espejos (tienen tratamiento químico especial)</li>
+      <li>Bombillas y tubos fluorescentes</li>
+      <li>Cerámica, porcelana o loza</li>
+      <li>Vidrio de ventanas o parabrisas (vidrio templado)</li>
+      <li>Vasos y copas de cristal</li>
+    </ul>
+  </div>
+
+  <div class="tips-section">
+    <h3> Consejos</h3>
+    <ul>
+      <li>Retira tapas y corchos antes de reciclar.</li>
+      <li>No es necesario quitar las etiquetas.</li>
+      <li>Enjuaga los envases brevemente.</li>
+      <li>Usa siempre el contenedor verde para vidrio.</li>
+    </ul>
+  </div>
 </ion-content>

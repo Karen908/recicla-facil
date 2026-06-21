@@ -3,23 +3,48 @@
     <ion-buttons slot="start">
       <ion-back-button defaultHref="/categories"></ion-back-button>
     </ion-buttons>
-    <ion-title>Atrás</ion-title>
+    <ion-title>Plástico</ion-title>
   </ion-toolbar>
 </ion-header>
 
-<ion-content class="ion-padding">
-  <h2>Reciclaje de Plástico</h2>
+<ion-content class="ion-padding material-detail">
+  <div class="material-hero">
+    <img src="assets/bottle.png" alt="Reciclaje de plástico" />
+    <h2>Reciclaje de Plástico</h2>
+    <p class="intro">
+      Reciclar plástico correctamente significa darle una segunda vida y evitar que contamine nuestros océanos y suelos.
+    </p>
+  </div>
 
-  <img src="assets/bottle.png" 
-       alt="Reciclaje de plástico" 
-       style="width:60%; max-width:220px; display:block; margin:0 auto 16px; border-radius:8px;" />
+  <div class="info-section yes">
+    <h3> Qué sí reciclar</h3>
+    <ul>
+      <li>Botellas de agua, refrescos y jugos (PET)</li>
+      <li>Envases de productos de limpieza (HDPE)</li>
+      <li>Tapas de botellas (dejar puestas)</li>
+      <li>Bandejas y envases de alimentos limpios</li>
+      <li>Bolsas de plástico limpias (llevar a punto de acopio)</li>
+    </ul>
+  </div>
 
-  <p>
-    Reciclar plástico correctamente significa darle una segunda vida y evitar que contamine.
-    <br><br>
-    • Lava los envases para quitar restos de comida o líquidos.<br>
-    • Separa tapas y etiquetas si es posible.<br>
-    • Deposítalos en el contenedor adecuado de plásticos y envases.<br>
-    • Evita mezclarlo con basura orgánica o papel.
-  </p>
+  <div class="info-section no">
+    <h3> Qué no reciclar</h3>
+    <ul>
+      <li>Envases de unicel / icopor (poliestireno expandido)</li>
+      <li>Plásticos sucios con restos de comida</li>
+      <li>Juguetes de plástico mixto</li>
+      <li>Pañales y productos de higiene</li>
+      <li>Envoltorios metalizados (papas, snacks)</li>
+    </ul>
+  </div>
+
+  <div class="tips-section">
+    <h3> Consejos</h3>
+    <ul>
+      <li>Lava los envases para quitar restos de comida o líquidos.</li>
+      <li>Separa tapas y etiquetas si es posible.</li>
+      <li>Aplasta las botellas para ahorrar espacio.</li>
+      <li>Busca el número de reciclaje (1-7) en la base del envase.</li>
+    </ul>
+  </div>
 </ion-content>

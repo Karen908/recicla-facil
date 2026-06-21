@@ -1,9 +1,12 @@
 import type { CapacitorConfig } from '@capacitor/cli';
 
 const config: CapacitorConfig = {
-  appId: 'io.ionic.starter',
-  appName: 'ResiclaFacil',
-  webDir: 'www'
+  appId: 'com.reciclafacil.app',
+  appName: 'Recicla Fácil',
+  webDir: 'www',
+  server: {
+    androidScheme: 'https',
+  },
 };
 
 export default config;
